@@ -241,6 +241,9 @@
   .pledge div{display:grid;grid-template-columns:1fr auto;gap:20px;padding:18px 0;border-bottom:1px solid color-mix(in srgb,var(--gold) 25%,transparent);align-items:baseline}
   .pledge .k{font-family:var(--display);font-size:24px;font-weight:500}
   .pledge .v{font-family:var(--caps);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-align:right}
+  .pledge a.v{text-decoration:none}
+  .pledge a.v:hover{color:var(--gold-pale)}
+  .about{padding-top:0}
 
   footer{padding:64px 0 max(40px,env(safe-area-inset-bottom));border-top:1px solid color-mix(in srgb,var(--gold) 30%,transparent);background:var(--night-2)}
   footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:32px;align-items:center}
@@ -340,6 +343,7 @@
       <a href="#shajarah">Your shajarah</a>
       <a href="#weavers">The weavers</a>
       <a href="#occasions">Occasions</a>
+      <a href="#about">About</a>
     </nav>
     <div class="right">
       <button class="cartbtn" id="open-cart" aria-label="Open cart"><span class="lbl">Order</span> <span class="count num" id="cart-count">0</span></button>
@@ -356,6 +360,7 @@
     <a href="#shajarah">Your shajarah</a>
     <a href="#weavers">The weavers</a>
     <a href="#occasions">Occasions</a>
+    <a href="#about">About</a>
     <span class="ar">يا ليالي</span>
   </nav>
 </div>
@@ -508,13 +513,30 @@
       </div>
     </div>
   </section>
+
+  <section class="weavers about" id="about">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">About</span>
+        <h2>YLAYLA, <span class="gold-text">from Dubai.</span></h2>
+        <p style="margin-top:22px">YLAYLA, يا ليالي, "O nights", makes Sadu gifts for the nights that matter: weddings, henna nights, Eid, National Day and the majlis. Each mandoos and sachet is finished by hand with real woven Sadu and the same gold rope.</p>
+        <p>We work from Dubai and make every order to the occasion, from a single gift to guest favours for five hundred. Call or message us to plan yours.</p>
+      </div>
+      <div class="pledge reveal d1">
+        <div><span class="k">Phone</span><a class="v" href="tel:+971502235397">+971 50 223 5397</a></div>
+        <div><span class="k">Email</span><a class="v" href="mailto:hello@ylayla.com">hello@ylayla.com</a></div>
+        <div><span class="k">Location</span><span class="v">Dubai, United Arab Emirates</span></div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="wrap">
     <img class="flogo" src="logo.png" alt="" width="120" height="131" loading="lazy">
-    <p class="fine">YLAYLA, يا ليالي, "O nights". Sadu gifting for weddings, Eid, National Day and the majlis. Abu Dhabi, United Arab Emirates. Guest favours ship chilled where henna is included.</p>
+    <p class="fine">YLAYLA, يا ليالي, "O nights". Sadu gifting for weddings, Eid, National Day and the majlis. Dubai, United Arab Emirates. Guest favours ship chilled where henna is included.</p>
     <div class="right">
+      <a href="tel:+971502235397">+971 50 223 5397</a>
       <a href="mailto:hello@ylayla.com">hello@ylayla.com</a>
       <span>Trade orders · corporate@ylayla.com</span>
       <span>© 2026 YLAYLA</span>
